@@ -1,0 +1,24 @@
+# Node
+node_modules
+dist
+build
+*.log
+
+# React
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# .NET
+bin/
+obj/
+*.user
+*.dbmdl
+*.jfm
+*.pdb
+*.exe
+*.dll
+
+# Visual Studio Code
+.vscode/
